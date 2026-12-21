@@ -37,22 +37,22 @@ Total: **46,043** lines of code across **302** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 88,977 · **Forks**: 58,182 · **Open issues**: 3,589 · **Contributors**: 257
+- **Stars**: 88,982 · **Forks**: 58,176 · **Open issues**: 3,590 · **Contributors**: 256
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 931 · **Open PRs**: 187 · **Closed issues**: 2882 · **Open issues**: 707 · **Commits**: 3149
+- **Releases**: 77 · **Merged PRs**: 931 · **Open PRs**: 187 · **Closed issues**: 2882 · **Open issues**: 708 · **Commits**: 3149
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 24 | 1 | 10 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 35 | 2 | 16 | 0 |
-| 90d | 2026-09-21 | 0 | 3 | 38 | 2 | 19 | 5 |
-| last180d | 2026-06-23 | 0 | 39 | 62 | 3 | 28 | 41 |
-| 360d | 2025-12-25 | 0 | 40 | 93 | 16 | 49 | 42 |
-| last720d | 2024-12-30 | 2 | 94 | 132 | 133 | 268 | 268 |
+| 30d | 2026-11-21 | 0 | 0 | 22 | 1 | 10 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 35 | 2 | 16 | 0 |
+| 90d | 2026-09-22 | 0 | 3 | 38 | 2 | 20 | 5 |
+| last180d | 2026-06-24 | 0 | 39 | 62 | 3 | 29 | 41 |
+| 360d | 2025-12-26 | 0 | 40 | 93 | 16 | 50 | 42 |
+| last720d | 2024-12-31 | 2 | 94 | 132 | 133 | 268 | 261 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for NextChat lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:00:03Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:39:13Z._
