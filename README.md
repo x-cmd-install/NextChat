@@ -14,12 +14,12 @@ x install NextChat
 
 ## Code insight
 
-Total: **46,139** lines of code across **303** files in the top 5 languages.
+Total: **46,277** lines of code across **306** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 27,969 | 912 | 2,346 | 155 |
-| Tsx | 10,747 | 243 | 756 | 31 |
+| TypeScript | 28,115 | 905 | 2,373 | 158 |
+| Tsx | 10,739 | 243 | 756 | 31 |
 | Sass | 4,296 | 15 | 732 | 25 |
 | Json | 1,907 | 0 | 1 | 7 |
 | Svg | 576 | 0 | 0 | 85 |
@@ -33,26 +33,26 @@ Total: **46,139** lines of code across **303** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.16.1` (2025-07-29)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-30
 
 ## Popularity
 
-- **Stars**: 88,967 · **Forks**: 58,059 · **Open issues**: 3,591 · **Contributors**: 256
+- **Stars**: 88,967 · **Forks**: 58,048 · **Open issues**: 3,591 · **Contributors**: 256
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 932 · **Open PRs**: 193 · **Closed issues**: 2882 · **Open issues**: 709 · **Commits**: 3151
+- **Releases**: 77 · **Merged PRs**: 933 · **Open PRs**: 199 · **Closed issues**: 2882 · **Open issues**: 709 · **Commits**: 3153
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 1 | 22 | 0 | 9 | 1 |
-| last60d | 2026-10-30 | 0 | 1 | 39 | 2 | 16 | 1 |
-| 90d | 2026-09-30 | 0 | 4 | 44 | 2 | 21 | 6 |
-| last180d | 2026-07-02 | 0 | 40 | 66 | 2 | 30 | 8 |
-| 360d | 2026-01-03 | 0 | 41 | 97 | 16 | 50 | 43 |
-| last720d | 2025-01-08 | 2 | 93 | 137 | 127 | 259 | 254 |
+| 30d | 2026-11-30 | 0 | 2 | 28 | 0 | 9 | 2 |
+| last60d | 2026-10-31 | 0 | 2 | 45 | 2 | 16 | 2 |
+| 90d | 2026-10-01 | 0 | 5 | 50 | 2 | 21 | 7 |
+| last180d | 2026-07-03 | 0 | 41 | 72 | 2 | 30 | 9 |
+| 360d | 2026-01-04 | 0 | 42 | 103 | 16 | 50 | 44 |
+| last720d | 2025-01-09 | 2 | 94 | 143 | 127 | 258 | 256 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for NextChat lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:12:22Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:23:23Z._
